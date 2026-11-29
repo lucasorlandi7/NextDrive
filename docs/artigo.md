@@ -115,7 +115,17 @@ Os requisitos completos estão no [README](../README.md). A tabela abaixo mostra
 
 ## 3 Metodologia e planejamento
 
-O trabalho foi organizado em etapas, com as tarefas divididas entre os integrantes e acompanhadas no **GitHub Projects**:
+### 3.1 Organização da equipe
+
+O grupo se organizou por um **grupo de WhatsApp**, onde foram combinadas as tarefas, os prazos e as decisões do projeto. Não houve papéis fixos (por exemplo, um responsável só pelo banco ou só pelo Java): as tarefas foram divididas por demanda, e cada integrante assumia a próxima parte conforme a sua disponibilidade e o andamento do trabalho.
+
+O acompanhamento do andamento foi feito pelo **GitHub**: cada parte concluída foi enviada ao repositório, e o histórico de *commits* registra o que foi feito, por quem e quando.
+
+Na reta final, o grupo criou um quadro **Kanban** no GitHub Projects, o [Next Drive - Planejamento](https://github.com/users/lucasorlandi7/projects/1), com as colunas **A fazer**, **Fazendo** e **Feito**. Cada cartão é uma *issue* do repositório, com a descrição da tarefa. As tarefas já concluídas foram registradas na coluna "Feito", e as restantes (revisão final do artigo com a formatação ABNT, ensaio da apresentação e autoavaliação) passaram a ser acompanhadas pelo quadro até a entrega.
+
+### 3.2 Desenvolvimento incremental
+
+O trabalho seguiu uma abordagem **incremental e iterativa**: o sistema foi construído em etapas, e cada etapa foi revisada e ajustada antes da seguinte.
 
 | Etapa | Objetivo |
 |---|---|
@@ -126,7 +136,33 @@ O trabalho foi organizado em etapas, com as tarefas divididas entre os integrant
 | 5 | Aplicação Java: classes de domínio, acesso a dados e telas. |
 | 6 | Entrega: README, artigo, revisão e apresentação. |
 
-Durante o desenvolvimento, o grupo simplificou o escopo do sistema: a primeira versão tinha várias lojas, funcionários, clientes pessoa jurídica, multas de trânsito e caução. Para que todos conseguissem entender e explicar o código, a versão final ficou com o núcleo do processo de locação, mantendo todos os itens técnicos pedidos pelas três disciplinas. Todo o histórico dessa mudança está nos *commits* do repositório.
+A principal iteração aconteceu em 22/11/2026. A primeira versão do sistema tinha várias lojas, funcionários, clientes pessoa jurídica, multas de trânsito e caução. Para que todos conseguissem entender e explicar o código, o grupo simplificou o escopo e manteve o núcleo do processo de locação, com todos os itens técnicos pedidos pelas três disciplinas. Depois dessa mudança, a documentação (modelo relacional, dicionário de dados, diagramas UML e artigo) foi refeita para ficar consistente com o novo sistema. Todo o histórico dessa mudança está nos *commits* do repositório.
+
+### 3.3 Registro das atividades no repositório
+
+Distribuição dos *commits* ao longo do projeto (de 27/10/2026 a 25/11/2026):
+
+| Semana | Diogo | Lucas | Samuel | Felipe | Total |
+|---|:---:|:---:|:---:|:---:|:---:|
+| 26/10 a 01/11 | 0 | 2 | 0 | 0 | 2 |
+| 02/11 a 08/11 | 1 | 0 | 0 | 0 | 1 |
+| 09/11 a 15/11 | 10 | 1 | 0 | 0 | 11 |
+| 16/11 a 22/11 | 42 | 25 | 4 | 0 | 71 |
+| 23/11 a 25/11 | 27 | 10 | 3 | 1 | 41 |
+| **Total** | **80** | **38** | **7** | **1** | **126** |
+
+Divisão das responsabilidades entre os integrantes:
+
+| Integrante | Responsabilidades principais |
+|---|---|
+| Lucas Orlandi | Aplicação Java (classes de domínio, DAOs, *controllers* e telas), scripts SQL do banco, testes, diagramas de casos de uso e de estados e simplificação do escopo do sistema |
+| Diogo Rodrigo Nielsson | Modelo relacional, dicionário de dados, políticas de acesso, backup e restore, relatórios (SELECTs), diagramas de classes, sequência e atividades, artigo, prints das telas e organização das tarefas no quadro Kanban |
+| Samuel Gralow | Escrita, formatação e organização do README |
+| Felipe Kremer | Link do quadro Kanban no README |
+
+### 3.4 Avaliação do planejamento
+
+A comunicação pelo WhatsApp funcionou para combinar as tarefas, mas a falta de papéis definidos e de um quadro de tarefas desde o início teve custos: parte do trabalho ficou concentrada no fim do prazo (como mostra a tabela de *commits*) e a troca de escopo exigiu refazer parte da documentação. A adoção do quadro Kanban na reta final deixou visível o que faltava e quem estava responsável por cada tarefa. Em projetos futuros, o grupo pretende usar o quadro desde o início, com um responsável e um prazo para cada tarefa.
 
 ---
 
@@ -1213,7 +1249,7 @@ mvn spring-boot:run
 
 4. **Acesso:** o navegador abre em <http://localhost:8080>. Entre com o usuário `admin` e a senha `1234`.
 
-Mais detalhes em [`java/README.md`](../java/README.md).
+Mais detalhes no [README do repositório](../README.md).
 
 ---
 
