@@ -275,8 +275,6 @@ http://localhost:8080
 
 **Senha:** `1234`
 
-Para mais informações, consulte [`java/README.md`](java/README.md).
-
 ## 11. Organização do desenvolvimento
 
 O desenvolvimento do Next Drive foi organizado de forma colaborativa, com divisão das atividades entre os integrantes da equipe e acompanhamento das tarefas durante o projeto.
