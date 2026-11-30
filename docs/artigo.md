@@ -107,7 +107,7 @@ Os requisitos completos estão no [README](../README.md). A tabela abaixo mostra
 | RNF03 | Todos os dados ficam no PostgreSQL. |
 | RNF04 | Todo acesso ao banco usa `PreparedStatement`; nenhuma consulta concatena dados digitados pelo usuário. |
 | RNF05 | Perfis `grupo_atendente` e `grupo_gerente`, com privilégios diferentes (seção 5.8). |
-| RNF06 / RNF07 | Pacotes e nomes no padrão Java; classes e métodos documentados com JavaDoc. |
+| RNF06 / RNF07 | Pacotes e nomes no padrão Java. Atendido em parte: as classes e os métodos com regra de negócio ou acesso ao banco têm JavaDoc; getters, setters e `toString()` ficaram sem comentário. |
 | RNF08 | Código e documentação versionados no GitHub. |
 | RNF09 | Diagramas UML conferidos com o código e o banco (seção 6). |
 | RNF10 | Quadro Kanban no GitHub Projects (seção 3.1). |
@@ -1140,7 +1140,7 @@ Os conceitos aparecem no pacote `model` e estão detalhados na seção 6.2:
 
 ### 7.6 Documentação
 
-As classes e os métodos públicos têm JavaDoc. A documentação pode ser gerada com:
+As classes e os métodos com regra de negócio ou acesso ao banco têm JavaDoc; getters, setters e `toString()` ficaram sem comentário. A documentação pode ser gerada com:
 
 ```bash
 cd java
