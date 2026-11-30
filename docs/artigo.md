@@ -106,10 +106,11 @@ Os requisitos completos estão no [README](../README.md). A tabela abaixo mostra
 | RNF01 / RNF02 | Java 17 com interface web acessada pelo navegador. |
 | RNF03 | Todos os dados ficam no PostgreSQL. |
 | RNF04 | Todo acesso ao banco usa `PreparedStatement`; nenhuma consulta concatena dados digitados pelo usuário. |
-| RNF05 | Atendido em parte: as senhas dos usuários do banco são guardadas pelo PostgreSQL de forma criptografada; o login da aplicação usa usuário e senha fixos (limitação na seção 11). |
+| RNF05 | Perfis `grupo_atendente` e `grupo_gerente`, com privilégios diferentes (seção 5.8). |
 | RNF06 / RNF07 | Pacotes e nomes no padrão Java; classes e métodos documentados com JavaDoc. |
 | RNF08 | Código e documentação versionados no GitHub. |
 | RNF09 | Diagramas UML conferidos com o código e o banco (seção 6). |
+| RNF10 | Quadro Kanban no GitHub Projects (seção 3.1). |
 
 ---
 
@@ -140,7 +141,7 @@ A principal iteração aconteceu em 22/11/2026. A primeira versão do sistema ti
 
 ### 3.3 Registro das atividades no repositório
 
-Distribuição dos *commits* ao longo do projeto (de 27/10/2026 a 25/11/2026):
+Distribuição dos *commits* ao longo do projeto (de 27/10/2026 a 29/11/2026):
 
 | Semana | Diogo | Lucas | Samuel | Felipe | Total |
 |---|:---:|:---:|:---:|:---:|:---:|
@@ -148,8 +149,8 @@ Distribuição dos *commits* ao longo do projeto (de 27/10/2026 a 25/11/2026):
 | 02/11 a 08/11 | 1 | 0 | 0 | 0 | 1 |
 | 09/11 a 15/11 | 10 | 1 | 0 | 0 | 11 |
 | 16/11 a 22/11 | 42 | 25 | 4 | 0 | 71 |
-| 23/11 a 25/11 | 27 | 10 | 3 | 1 | 41 |
-| **Total** | **80** | **38** | **7** | **1** | **126** |
+| 23/11 a 29/11 | 29 | 10 | 3 | 1 | 43 |
+| **Total** | **82** | **38** | **7** | **1** | **128** |
 
 Divisão das responsabilidades entre os integrantes:
 
