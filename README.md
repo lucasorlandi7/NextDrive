@@ -121,6 +121,7 @@ NextDrive/
 │   │   ├── estados-reserva.jpeg
 │   │   ├── estados-locação.jpeg
 │   │   └── diagrama-relacional.jpeg
+│   ├── Artigo-Next-Drive.docx
 │   ├── artigo.md
 │   ├── backup-restore.md
 │   ├── dicionario-de-dados.md
@@ -210,7 +211,7 @@ Os diagramas UML documentam a estrutura, o comportamento e os principais process
 | Estados — locação | [Ver estados da locação](docs/uml/estados-loca%C3%A7%C3%A3o.jpeg) | RF22 |
 | Relacional | [Ver diagrama relacional](docs/uml/diagrama-relacional.jpeg) | BDII |
 
-A explicação de cada diagrama está no [artigo](docs/artigo.md).
+O [artigo](docs/artigo.md) comenta os diagramas na seção 4.4.
 
 ## 9. Telas do sistema
 
@@ -291,7 +292,7 @@ As tarefas e os prazos foram combinados em um grupo de WhatsApp, sem papéis fix
 
 O código-fonte e a documentação do projeto foram mantidos em um repositório GitHub, utilizando Git para controle de versão.
 
-O versionamento permitiu registrar as alterações realizadas, integrar as contribuições dos integrantes e manter o histórico de desenvolvimento do sistema.
+O repositório começou em 27/10/2026 com o README e os requisitos. A primeira versão completa do sistema entrou em 10/11/2026, em um único *commit*, e as mudanças seguintes, como a simplificação do escopo em 22/11/2026, aparecem *commit* a *commit*.
 
 **Repositório do projeto:**  
 https://github.com/lucasorlandi7/NextDrive
