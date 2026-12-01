@@ -138,9 +138,10 @@ NextDrive/
 |---|---|
 | Enunciado do trabalho | [`Enunciado_Trabalho_A1.pdf`](Enunciado_Trabalho_A1.pdf) |
 | Levantamento de requisitos | [`Levantamento de Requisitos.docx`](Levantamento%20de%20Requisitos.docx) |
-| Artigo completo | [`docs/artigo.md`](docs/artigo.md) |
-| Descrição do modelo de negócio | [Artigo](docs/artigo.md) (seção 2) |
-| Diagrama relacional | [Imagem](docs/uml/diagrama-relacional.jpeg) · [Artigo](docs/artigo.md) (seção 4) |
+| Artigo (modelo da Unoesc) | [`docs/Artigo-Next-Drive.pdf`](docs/Artigo-Next-Drive.pdf) · [`docs/Artigo-Next-Drive.docx`](docs/Artigo-Next-Drive.docx) |
+| Artigo em Markdown | [`docs/artigo.md`](docs/artigo.md) |
+| Descrição do modelo de negócio | [Artigo](docs/artigo.md) (seção 4.1) |
+| Diagrama relacional | [Imagem](docs/uml/diagrama-relacional.jpeg) · [Artigo](docs/artigo.md) (seção 4.2) |
 | Dicionário de dados | [`docs/dicionario-de-dados.md`](docs/dicionario-de-dados.md) |
 | Scripts do banco de dados | [`sql/`](sql/) |
 | Políticas de acesso | [`docs/politicas-de-acesso.md`](docs/politicas-de-acesso.md) |
