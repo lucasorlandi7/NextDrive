@@ -36,7 +36,7 @@ Os dois grupos também podem usar as sequências dos `id` (`USAGE, SELECT`), sem
 
 ## Regras que essa tabela garante
 
-- **O atendente não exclui nada.** Ele só pode alterar a situação de um carro (por exemplo, mandar para manutenção), mas não cadastra nem apaga carros e categorias.
+- **O atendente não exclui nada.** Ele pode alterar os dados de um carro (por exemplo, mandar para manutenção ou atualizar a quilometragem), mas não cadastra nem apaga carros e categorias. A permissão de alteração vale para a tabela `veiculo` inteira, não só para a coluna `status`.
 - **Ninguém exclui locações e pagamentos**, nem o gerente. São o histórico financeiro da locadora; um pagamento errado é corrigido com alteração, e a alteração fica registrada na auditoria.
 - **A auditoria é só leitura e só para o gerente.** Nenhum grupo pode incluir ou alterar `auditoria_pagamento` diretamente. Ela é preenchida pelo trigger `trg_auditar_pagamento`, cuja função roda com `SECURITY DEFINER` (com as permissões do dono do banco). Por isso o pagamento feito pelo atendente também é auditado, mesmo ele não tendo acesso à tabela.
 - **O faturamento é só do gerente**: o atendente não lê a view `vw_faturamento_categoria`.
