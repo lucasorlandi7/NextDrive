@@ -138,7 +138,7 @@ NextDrive/
 |---|---|
 | Enunciado do trabalho | [`Enunciado_Trabalho_A1.pdf`](Enunciado_Trabalho_A1.pdf) |
 | Levantamento de requisitos | [`Levantamento de Requisitos.docx`](Levantamento%20de%20Requisitos.docx) |
-| Artigo (modelo da Unoesc) | [`docs/Artigo-Next-Drive.pdf`](docs/Artigo-Next-Drive.pdf) · [`docs/Artigo-Next-Drive.docx`](docs/Artigo-Next-Drive.docx) |
+| Artigo (modelo da Unoesc) | [`docs/Artigo-Next-Drive.docx`](docs/Artigo-Next-Drive.docx) |
 | Artigo em Markdown | [`docs/artigo.md`](docs/artigo.md) |
 | Descrição do modelo de negócio | [Artigo](docs/artigo.md) (seção 4.1) |
 | Diagrama relacional | [Imagem](docs/uml/diagrama-relacional.jpeg) · [Artigo](docs/artigo.md) (seção 4.2) |
@@ -282,9 +282,7 @@ O desenvolvimento do Next Drive foi organizado de forma colaborativa, com divis�
 
 ### 11.1 Planejamento das atividades
 
-As atividades foram distribuídas considerando os módulos do sistema e os requisitos das disciplinas de Programação II, Engenharia de Software I e Banco de Dados II.
-
-O planejamento e o acompanhamento das tarefas foram realizados por meio do GitHub Projects, permitindo organizar as atividades, acompanhar seu andamento e identificar as responsabilidades de cada integrante.
+As tarefas e os prazos foram combinados em um grupo de WhatsApp, sem papéis fixos: cada integrante assumia a parte seguinte conforme a disponibilidade. O quadro Kanban no GitHub Projects só foi criado na reta final. As tarefas que já estavam prontas foram registradas direto na coluna "Feito", e as restantes (revisão do artigo, ensaio da apresentação e autoavaliação) passaram a ser acompanhadas pelo quadro. A seção 3 do [artigo](docs/artigo.md) descreve esse processo.
 
 
 *Quadro Kanban do projeto:* [Next Drive - Planejamento](https://github.com/users/lucasorlandi7/projects/1)
