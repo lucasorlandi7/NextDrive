@@ -1,6 +1,6 @@
 # Next Drive: sistema *web* para gestão de locação de veículos
 
-> Versão em Markdown do artigo entregue. O arquivo no modelo de artigo da Unoesc está em [`Artigo-Next-Drive.pdf`](Artigo-Next-Drive.pdf) e [`Artigo-Next-Drive.docx`](Artigo-Next-Drive.docx).
+> Versão em Markdown do artigo entregue. O arquivo no modelo de artigo da Unoesc está em [`Artigo-Next-Drive.docx`](Artigo-Next-Drive.docx).
 
 Lucas Orlandi[^1]  
 Samuel Gralow[^2]  
