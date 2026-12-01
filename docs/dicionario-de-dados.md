@@ -66,9 +66,9 @@ O aluguel em si: começa na retirada do carro e termina na devolução.
 | `reserva_id` | `INTEGER` | Não | **FK** → `reserva(id)` e **UK**: cada reserva gera no máximo uma locação |
 | `veiculo_id` | `INTEGER` | Não | **FK** → `veiculo(id)`. O trigger `trg_validar_locacao` só aceita carro `DISPONIVEL` e sem outra locação aberta |
 | `data_retirada` | `DATE` | Não | Dia em que o carro saiu |
-| `data_devolucao_real` | `DATE` | Sim | Preenchida na devolução; não pode ser antes da retirada |
+| `data_devolucao_real` | `DATE` | Sim | Preenchida na devolução; `sp_devolver_veiculo` e a aplicação recusam data anterior à retirada (não há `CHECK` na tabela) |
 | `km_saida` | `INTEGER` | Não | Quilometragem na retirada |
-| `km_chegada` | `INTEGER` | Sim | Preenchida na devolução; não pode ser menor que `km_saida` |
+| `km_chegada` | `INTEGER` | Sim | Preenchida na devolução; `sp_devolver_veiculo` e a aplicação recusam valor menor que `km_saida` (não há `CHECK` na tabela) |
 | `valor_final` | `NUMERIC(10,2)` | Sim | Calculado na devolução: diárias (mínimo 1) + 30% da diária por dia de atraso |
 | `status` | `VARCHAR(10)` | Não | Padrão `ABERTA`; só aceita `ABERTA`, `ENCERRADA` ou `PAGA` |
 
